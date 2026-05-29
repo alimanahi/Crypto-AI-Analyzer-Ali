@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 
 const feedUrl = "https://cointelegraph.com/rss/tag/bitcoin";
-const rssProxyUrl = `/api/news?rss_url=${encodeURIComponent(feedUrl)}`;
+const directFeedUrl = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(feedUrl)}`;
+const proxyFeedUrl = `/api/news?rss_url=${encodeURIComponent(feedUrl)}`;
 
 function parseNewsFeed(payload) {
   const items = Array.isArray(payload?.items)
@@ -17,6 +18,28 @@ function parseNewsFeed(payload) {
   return items;
 }
 
+async function fetchNewsFeed() {
+  try {
+    const directResponse = await fetch(directFeedUrl);
+
+    if (directResponse.ok) {
+      return directResponse.json();
+    }
+
+    console.warn("Direct news feed request failed, trying local proxy fallback.", directResponse.status);
+  } catch (directError) {
+    console.warn("Direct news feed request failed, trying local proxy fallback.", directError);
+  }
+
+  const proxyResponse = await fetch(proxyFeedUrl);
+
+  if (!proxyResponse.ok) {
+    throw new Error(`News feed request failed with status ${proxyResponse.status}`);
+  }
+
+  return proxyResponse.json();
+}
+
 export default function News() {
   const [newsItems, setNewsItems] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -30,13 +53,7 @@ export default function News() {
         setLoading(true);
         setError("");
 
-        const response = await fetch(rssProxyUrl);
-
-        if (!response.ok) {
-          throw new Error(`News feed request failed with status ${response.status}`);
-        }
-
-        const payload = await response.json();
+        const payload = await fetchNewsFeed();
         const parsedItems = parseNewsFeed(payload)
           .slice(0, 6)
           .map((item) => ({ ...item, source: "Cointelegraph" }));
