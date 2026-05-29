@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/">
+  <channel>
+    <title>Cointelegraph.com News</title>
+    <link>https://cointelegraph.com</link>
+    <atom:link href="https://cointelegraph.com/rss/tag/bitcoin?_=1780072605673&amp;_q=1780072605673" rel="self" type="application/rss+xml"/>
+    <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
+    <generator>cointelegraph.com</generator>
+    <lastBuildDate>Fri, 29 May 2026 16:36:46 +0000</lastBuildDate>
+    <language>en</language>
+    <sy:updatePeriod>hourly</sy:updatePeriod>
+    <sy:updateFrequency>1</sy:updateFrequency>
+    <image>
+      <title>Cointelegraph.com News</title>
+      <link>https://cointelegraph.com</link>
+      <url>https://s3.cointelegraph.com/storage/uploads/view/b9ea15d46738b4df64e6e100ab59b373.png</url>
+      <description>Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.</description>
+    </image>
+    <item>
+      <title>Bitcoin ETFs bleed $2.8B in record nine-day outflow streak</title>
+      <pubDate>Fri, 29 May 2026 14:20:32 +0000</pubDate>
+      <atom:updated>Fri, 29 May 2026 14:20:32 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-etfs-longest-outflow-streak-institutional-demand-cools</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bitcoin-etfs-longest-outflow-streak-institutional-demand-cools?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9sb3N0LWJpdGNvaW5zLWNyeXB0by1oYWNrLWhhY2tpbmctZmFsbGluZy1qZWFucy5qcGc=.jpg" alt="Bitcoin ETFs bleed $2.8B in record nine-day outflow streak" class="type:primaryImage"></p><p>Spot Bitcoin ETFs recorded a nine-day outflow streak totaling $2.84 billion, surpassing an eight-session outflow run in February 2025.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9sb3N0LWJpdGNvaW5zLWNyeXB0by1oYWNrLWhhY2tpbmctZmFsbGluZy1qZWFucy5qcGc=.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9sb3N0LWJpdGNvaW5zLWNyeXB0by1oYWNrLWhhY2tpbmctZmFsbGluZy1qZWFucy5qcGc=.jpg" length="528" type="image/jpg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitcoin falls out of the global top 10 assets as market cap dips below $1.5T</title>
+      <pubDate>Fri, 29 May 2026 12:09:23 +0000</pubDate>
+      <atom:updated>Fri, 29 May 2026 12:09:23 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-falls-out-of-the-global-top-10-assets-as-its-market-cap-dips-below-15t</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-falls-out-of-the-global-top-10-assets-as-its-market-cap-dips-below-15t?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9wcmljZS1za2llci1mYWxsLWZhbGxpbmctZG93bi1iaXRjb2luLmpwZw==.jpg" alt="Bitcoin falls out of the global top 10 assets as market cap dips below $1.5T" class="type:primaryImage"></p><p>Bitcoin’s market cap has dropped below $1.5 trillion, pushing it out of the world’s top 10 assets amid AI stock and precious metal rallies.</p>]]></description>
+      <dc:creator>Cointelegraph by Nancy Lubale</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9wcmljZS1za2llci1mYWxsLWZhbGxpbmctZG93bi1iaXRjb2luLmpwZw==.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9wcmljZS1za2llci1mYWxsLWZhbGxpbmctZG93bi1iaXRjb2luLmpwZw==.jpg" length="528" type="image/jpg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Strategy situation ‘out of hand,’ says Arca exec on $15B preferred stock burden</title>
+      <pubDate>Fri, 29 May 2026 12:05:09 +0000</pubDate>
+      <atom:updated>Fri, 29 May 2026 12:05:09 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/strategy-situation-out-of-hand-says-arca-cio-15-billion-prefs</guid>
+      <link><![CDATA[https://cointelegraph.com/news/strategy-situation-out-of-hand-says-arca-cio-15-billion-prefs?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9zcGFjZS1zaGlwLWNyYXNoLWFzdGVyb2lkLWRhbmdlci1hdHRhY2suanBn.jpg" alt="Strategy situation ‘out of hand,’ says Arca exec on $15B preferred stock burden" class="type:primaryImage"></p><p>Strategy’s capital structure may be under pressure as Arca’s Jeff Dorman highlights $15 billion in preferred stock obligations and CEO comments on possible Bitcoin sales.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9zcGFjZS1zaGlwLWNyYXNoLWFzdGVyb2lkLWRhbmdlci1hdHRhY2suanBn.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9zcGFjZS1zaGlwLWNyYXNoLWFzdGVyb2lkLWRhbmdlci1hdHRhY2suanBn.jpg" length="528" type="image/jpg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Texas Bitcoin reserve plans shift from ETF to direct BTC custody</title>
+      <pubDate>Fri, 29 May 2026 11:39:38 +0000</pubDate>
+      <atom:updated>Fri, 29 May 2026 11:39:38 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/texas-plans-shift-bitcoin-reserve-from-etf-to-direct-custody</guid>
+      <link><![CDATA[https://cointelegraph.com/news/texas-plans-shift-bitcoin-reserve-from-etf-to-direct-custody?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1tZXRhcGxhbmV0LXZzLXN0cmF0ZWd5LWtleS1kaWZmZXJlbmNlcy1pbi10aGVpci1hcHByb2FjaC10by1iaXRjb2luLWhvbGRpbmdzLTEuanBn.jpg" alt="Texas Bitcoin reserve plans shift from ETF to direct BTC custody" class="type:primaryImage"></p><p>Texas is hiring a crypto custodian to move its $10 million Strategic Bitcoin Reserve from BlackRock’s IBIT ETF into directly held coins and build full state‑level BTC plumbing.</p>]]></description>
+      <dc:creator>Cointelegraph by Christina Comben</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1tZXRhcGxhbmV0LXZzLXN0cmF0ZWd5LWtleS1kaWZmZXJlbmNlcy1pbi10aGVpci1hcHByb2FjaC10by1iaXRjb2luLWhvbGRpbmdzLTEuanBn.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1tZXRhcGxhbmV0LXZzLXN0cmF0ZWd5LWtleS1kaWZmZXJlbmNlcy1pbi10aGVpci1hcHByb2FjaC10by1iaXRjb2luLWhvbGRpbmdzLTEuanBn.jpg" length="528" type="image/jpg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitcoin’s major holders halt buys as demand slows: CryptoQuant</title>
+      <pubDate>Fri, 29 May 2026 04:33:46 +0000</pubDate>
+      <atom:updated>Fri, 29 May 2026 04:33:46 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-hodling-structure-weakening-across-major-investor-cohorts-cryptoquant</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bitcoin-hodling-structure-weakening-across-major-investor-cohorts-cryptoquant?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1jb2luYmFzZS1zZWVrcy1pcG8tMS5qcGc=.jpg" alt="Bitcoin’s major holders halt buys as demand slows: CryptoQuant" class="type:primaryImage"></p><p>CryptoQuant says that the holding structure for large Bitcoin holders is deteriorating, a trend that has historically preceded “sustained price weakness.”
+</p>]]></description>
+      <dc:creator>Cointelegraph by Martin Young</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1jb2luYmFzZS1zZWVrcy1pcG8tMS5qcGc=.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1jb2luYmFzZS1zZWVrcy1pcG8tMS5qcGc=.jpg" length="528" type="image/jpg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitcoin’s trapped under $74K while $9B options expiry looms: Are bears back in control?</title>
+      <pubDate>Fri, 29 May 2026 03:44:40 +0000</pubDate>
+      <atom:updated>Fri, 29 May 2026 03:44:40 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoins-trapped-under-74k-while-9b-options-expiry-looms-are-bears-back-in-control</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoins-trapped-under-74k-while-9b-options-expiry-looms-are-bears-back-in-control?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1ub3Rlcy1mcm9tLXRoZS1icmluay1yaHltZS1hbmQtcmVhc29uLWluLWEtYmVhci1tYXJrZXQtMy5qcGc=.jpg" alt="Bitcoin’s trapped under $74K while $9B options expiry looms: Are bears back in control?" class="type:primaryImage"></p><p>Bears hold the upper hand for Friday's $9 billion options expiry, keeping Bitcoin under pressure amid heavy ETF outflows and corporate selling</p>]]></description>
+      <dc:creator>Cointelegraph by Marcel Pechman</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1ub3Rlcy1mcm9tLXRoZS1icmluay1yaHltZS1hbmQtcmVhc29uLWluLWEtYmVhci1tYXJrZXQtMy5qcGc=.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1ub3Rlcy1mcm9tLXRoZS1icmluay1yaHltZS1hbmQtcmVhc29uLWluLWEtYmVhci1tYXJrZXQtMy5qcGc=.jpg" length="528" type="image/jpg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Buy $72K dip, or jump ship: What will Bitcoin bulls do?</title>
+      <pubDate>Fri, 29 May 2026 01:10:12 +0000</pubDate>
+      <atom:updated>Fri, 29 May 2026 01:10:12 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/buy-the-72k-dip-or-jump-ship-what-will-bitcoin-bulls-do</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/buy-the-72k-dip-or-jump-ship-what-will-bitcoin-bulls-do?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1iaXRjb2luLXdpbGwtc3VyZ2UtaW4tMjAyMy1idXQtYmUtY2FyZWZ1bC13aGF0LXlvdS13aXNoLWZvci1idWxsLmpwZw==.jpg" alt="Buy $72K dip, or jump ship: What will Bitcoin bulls do?" class="type:primaryImage"></p><p>Investors selling across spot, futures and ETF markets pushed Bitcoin into its monthly range lows near $72,000 but data shows retail investors buying the dip and opening longs. </p>]]></description>
+      <dc:creator>Cointelegraph by Antonio Oliveira</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1iaXRjb2luLXdpbGwtc3VyZ2UtaW4tMjAyMy1idXQtYmUtY2FyZWZ1bC13aGF0LXlvdS13aXNoLWZvci1idWxsLmpwZw==.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1iaXRjb2luLXdpbGwtc3VyZ2UtaW4tMjAyMy1idXQtYmUtY2FyZWZ1bC13aGF0LXlvdS13aXNoLWZvci1idWxsLmpwZw==.jpg" length="528" type="image/jpg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Fidelity Digital Assets highlights 'growing evidence' of shift from dollar-based systems</title>
+      <pubDate>Thu, 28 May 2026 22:32:50 +0000</pubDate>
+      <atom:updated>Thu, 28 May 2026 22:32:50 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/fidelity-digital-assets-shift-dollar-based-systems</guid>
+      <link><![CDATA[https://cointelegraph.com/news/fidelity-digital-assets-shift-dollar-based-systems?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1kby15b3UtaGF2ZS10aGUtcmlnaHQtdG8tcmVkZWVtLXlvdXItc3RhYmxlY29pbi5qcGc=.jpg" alt="Fidelity Digital Assets highlights 'growing evidence' of shift from dollar-based systems" class="type:primaryImage"></p><p>The investment firm said nation-states and central banks are increasingly turning to assets like Bitcoin and gold as alternative settlement systems outside of US control.</p>]]></description>
+      <dc:creator>Cointelegraph by Vince Quill</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1kby15b3UtaGF2ZS10aGUtcmlnaHQtdG8tcmVkZWVtLXlvdXItc3RhYmxlY29pbi5qcGc=.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1kby15b3UtaGF2ZS10aGUtcmlnaHQtdG8tcmVkZWVtLXlvdXItc3RhYmxlY29pbi5qcGc=.jpg" length="528" type="image/jpg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitcoin enters cool-down phase under $75K as ‘active distribution’ rises</title>
+      <pubDate>Thu, 28 May 2026 20:42:52 +0000</pubDate>
+      <atom:updated>Thu, 28 May 2026 20:42:52 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-enters-cooling-off-phase-under-75k-with-active-distribution-on-the-rise</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-enters-cooling-off-phase-under-75k-with-active-distribution-on-the-rise?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1ob3ctY29vbGluZy1pbmZsYXRpb24taGlzdG9yaWNhbGx5LWFmZmVjdHMtYml0Y29pbi1uYXJyYXRpdmVzLWFuZC1wcmljZS1iZWhhdmlvci5qcGc=.jpg" alt="Bitcoin enters cool-down phase under $75K as ‘active distribution’ rises" class="type:primaryImage"></p><p>Bitcoin’s slide toward $73,000 triggered active distribution signals, but lowered realized losses and weak spot volumes point to easing sell pressure.</p>]]></description>
+      <dc:creator>Cointelegraph by Biraajmaan Tamuly</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1ob3ctY29vbGluZy1pbmZsYXRpb24taGlzdG9yaWNhbGx5LWFmZmVjdHMtYml0Y29pbi1uYXJyYXRpdmVzLWFuZC1wcmljZS1iZWhhdmlvci5qcGc=.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1ob3ctY29vbGluZy1pbmZsYXRpb24taGlzdG9yaWNhbGx5LWFmZmVjdHMtYml0Y29pbi1uYXJyYXRpdmVzLWFuZC1wcmljZS1iZWhhdmlvci5qcGc=.jpg" length="528" type="image/jpg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Bitcoin bids farewell to CME futures gaps with $67K still on radar</title>
+      <pubDate>Thu, 28 May 2026 13:52:26 +0000</pubDate>
+      <atom:updated>Thu, 28 May 2026 13:52:26 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-bids-farewell-to-cme-gaps-with-67k-still-on-the-radar</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-bids-farewell-to-cme-gaps-with-67k-still-on-the-radar?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9zaG9vdGluZy1ncmFwaC1iaXRjb2luLmpwZw==.jpg" alt="Bitcoin bids farewell to CME futures gaps with $67K still on radar" class="type:primaryImage"></p><p>Bitcoin approached the final week of CME futures gaps with several still open, providing potential BTC price targets as low as $67,000.</p>]]></description>
+      <dc:creator>Cointelegraph by William Suberg</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9zaG9vdGluZy1ncmFwaC1iaXRjb2luLmpwZw==.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9zaG9vdGluZy1ncmFwaC1iaXRjb2luLmpwZw==.jpg" length="528" type="image/jpg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>BlackRock Bitcoin ETF sees near-record outflows as BTC dips below $75K</title>
+      <pubDate>Thu, 28 May 2026 12:22:53 +0000</pubDate>
+      <atom:updated>Thu, 28 May 2026 12:22:53 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/blackrocks-bitcoin-etf-ibit-near-record-outflows-btc-dip</guid>
+      <link><![CDATA[https://cointelegraph.com/news/blackrocks-bitcoin-etf-ibit-near-record-outflows-btc-dip?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9kb2xsYXJkYW1iYXdhdGVyZmFsbG1vbmV5ZmlhdDEuanBn.jpg" alt="BlackRock Bitcoin ETF sees near-record outflows as BTC dips below $75K" class="type:primaryImage"></p><p>US spot Bitcoin ETFs have turned negative year-to-date with $596 million in outflows as IBIT posted near-record withdrawals and Bitcoin fell below $75,000.</p>]]></description>
+      <dc:creator>Cointelegraph by Helen Partz</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9kb2xsYXJkYW1iYXdhdGVyZmFsbG1vbmV5ZmlhdDEuanBn.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9kb2xsYXJkYW1iYXdhdGVyZmFsbG1vbmV5ZmlhdDEuanBn.jpg" length="528" type="image/jpg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Mystery Bitcoin burn destroys 107 BTC worth about $8.5M</title>
+      <pubDate>Thu, 28 May 2026 12:09:09 +0000</pubDate>
+      <atom:updated>Thu, 28 May 2026 12:09:09 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/unknown-sender-burns-107-btc-unexplained-bitcoin-transfer</guid>
+      <link><![CDATA[https://cointelegraph.com/news/unknown-sender-burns-107-btc-unexplained-bitcoin-transfer?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1idXliYWNrLWFuZC1idXJuLXdoYXQtZG9lcy1pdC1tZWFuLWluLWNyeXB0by5qcGc=.jpg" alt="Mystery Bitcoin burn destroys 107 BTC worth about $8.5M" class="type:primaryImage"></p><p>An unknown entity burned $8.5 million worth of Bitcoin after 12 years of holding, rendering the BTC unspendable, despite its price increasing by 12,700%.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1idXliYWNrLWFuZC1idXJuLXdoYXQtZG9lcy1pdC1tZWFuLWluLWNyeXB0by5qcGc=.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1idXliYWNrLWFuZC1idXJuLXdoYXQtZG9lcy1pdC1tZWFuLWluLWNyeXB0by5qcGc=.jpg" length="528" type="image/jpg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Crypto liquidations hit $935M as Bitcoin price dips to $72.6K</title>
+      <pubDate>Thu, 28 May 2026 09:44:14 +0000</pubDate>
+      <atom:updated>Thu, 28 May 2026 09:44:14 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/crypto-liquidations-hit-935m-as-bitcoin-price-dips-to-726k</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/crypto-liquidations-hit-935m-as-bitcoin-price-dips-to-726k?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9iaXRjb2luLWNvdmVyLW1heS0yOC5qcGc=.jpg" alt="Crypto liquidations hit $935M as Bitcoin price dips to $72.6K" class="type:primaryImage"></p><p>Over $935 million was wiped out across the crypto market as traders shifted their focus to $70,000 as the last line of defense for Bitcoin.</p>]]></description>
+      <dc:creator>Cointelegraph by Nancy Lubale</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9iaXRjb2luLWNvdmVyLW1heS0yOC5qcGc=.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9iaXRjb2luLWNvdmVyLW1heS0yOC5qcGc=.jpg" length="528" type="image/jpg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Crypto markets shed $80B after fresh US strikes on Iran</title>
+      <pubDate>Thu, 28 May 2026 06:54:24 +0000</pubDate>
+      <atom:updated>Thu, 28 May 2026 06:54:24 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/crypto-markets-tank-80b-as-us-carries-out-fresh-strikes-on-iran</guid>
+      <link><![CDATA[https://cointelegraph.com/news/crypto-markets-tank-80b-as-us-carries-out-fresh-strikes-on-iran?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1jcnlwdG8tbWFya2V0LXRyYWRpbmctMS1pcmFuLmpwZw==.jpg" alt="Crypto markets shed $80B after fresh US strikes on Iran" class="type:primaryImage"></p><p>The crypto market capitalization has fallen to its lowest level since mid-April after the US carried out strikes on Iran for the second time in three days amid peace talks.</p>]]></description>
+      <dc:creator>Cointelegraph by Martin Young</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1jcnlwdG8tbWFya2V0LXRyYWRpbmctMS1pcmFuLmpwZw==.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1jcnlwdG8tbWFya2V0LXRyYWRpbmctMS1pcmFuLmpwZw==.jpg" length="528" type="image/jpg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitcoin funding spike shows longs defending $70K: Will ETF outflows reverse bulls’ efforts?</title>
+      <pubDate>Thu, 28 May 2026 05:09:22 +0000</pubDate>
+      <atom:updated>Thu, 28 May 2026 05:09:22 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-funding-spike-shows-longs-defending-75k-will-etf-outflows-reverse-bulls-efforts</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-funding-spike-shows-longs-defending-75k-will-etf-outflows-reverse-bulls-efforts?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1uZXdzY3J5cHRvLWJpdGNvaW4tMS5qcGc=.jpg" alt="Bitcoin funding spike shows longs defending $70K: Will ETF outflows reverse bulls’ efforts?" class="type:primaryImage"></p><p>Bitcoin dropped closer to a critical support level as spot and long futures traders’ efforts to hold $75,000 failed. Is sub-$70,000 BTC next?</p>]]></description>
+      <dc:creator>Cointelegraph by Antonio Oliveira</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1uZXdzY3J5cHRvLWJpdGNvaW4tMS5qcGc=.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1uZXdzY3J5cHRvLWJpdGNvaW4tMS5qcGc=.jpg" length="528" type="image/jpg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Kraken rolls out Bitcoin vault product for holders to earn yield</title>
+      <pubDate>Thu, 28 May 2026 02:50:41 +0000</pubDate>
+      <atom:updated>Thu, 28 May 2026 02:50:41 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/kraken-rolls-out-bitcoin-vault-for-holders-to-earn-yield</guid>
+      <link><![CDATA[https://cointelegraph.com/news/kraken-rolls-out-bitcoin-vault-for-holders-to-earn-yield?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1rcmFrZW4tcmV2aWV3LXlvdXItbmV3LWdvLXRvLWNyeXB0by1leGNoYW5nZS1iaXRjb2luLmpwZw==.jpg" alt="Kraken rolls out Bitcoin vault product for holders to earn yield" class="type:primaryImage"></p><p>Within the first 10 hours of launch, the Kraken Earn BTC Vault raked in $30 million worth of Bitcoin deposits from 4,000 unique wallets.</p>]]></description>
+      <dc:creator>Cointelegraph by Brayden Lindrea</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1rcmFrZW4tcmV2aWV3LXlvdXItbmV3LWdvLXRvLWNyeXB0by1leGNoYW5nZS1iaXRjb2luLmpwZw==.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1rcmFrZW4tcmV2aWV3LXlvdXItbmV3LWdvLXRvLWNyeXB0by1leGNoYW5nZS1iaXRjb2luLmpwZw==.jpg" length="528" type="image/jpg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitcoin falls further as BTC miners pivot to AI, pro-crypto legislation stalls</title>
+      <pubDate>Thu, 28 May 2026 01:35:49 +0000</pubDate>
+      <atom:updated>Thu, 28 May 2026 01:35:49 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-falls-further-as-btc-miners-pivot-to-ai-pro-crypto-legislation-stalls</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-falls-further-as-btc-miners-pivot-to-ai-pro-crypto-legislation-stalls?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9udXJzZS1wcmljZS1mYWxsLW5ldzMtMS5qcGc=.jpg" alt="Bitcoin falls further as BTC miners pivot to AI, pro-crypto legislation stalls" class="type:primaryImage"></p><p>Bitcoin’s underperformance of stocks deepened as BTC miners pivoted to AI and pro-crypto regulation in the United States stalled.</p>]]></description>
+      <dc:creator>Cointelegraph by Marcel Pechman</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9udXJzZS1wcmljZS1mYWxsLW5ldzMtMS5qcGc=.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9udXJzZS1wcmljZS1mYWxsLW5ldzMtMS5qcGc=.jpg" length="528" type="image/jpg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Bitcoin miner inflows to Binance soar as BTC struggles to hold uptrend: Is $70K next?</title>
+      <pubDate>Wed, 27 May 2026 22:04:13 +0000</pubDate>
+      <atom:updated>Wed, 27 May 2026 22:04:13 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-miner-inflows-rise-to-20k-on-binance-can-btc-hold-its-daily-uptrend</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-miner-inflows-rise-to-20k-on-binance-can-btc-hold-its-daily-uptrend?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1pcy1zdGFraW5nLXRoZS1hbnN3ZXItdG8tY3J5cHRvY3VycmVuY3lzLW1pbmluZy1wcm9ibGVtcy0xLmpwZw==.jpg" alt="Bitcoin miner inflows to Binance soar as BTC struggles to hold uptrend: Is $70K next?" class="type:primaryImage"></p><p>Weakening spot demand, miner inflows to exchanges and freshly opened shorts put downside pressure on Bitcoin price.</p>]]></description>
+      <dc:creator>Cointelegraph by Biraajmaan Tamuly</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1pcy1zdGFraW5nLXRoZS1hbnN3ZXItdG8tY3J5cHRvY3VycmVuY3lzLW1pbmluZy1wcm9ibGVtcy0xLmpwZw==.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1pcy1zdGFraW5nLXRoZS1hbnN3ZXItdG8tY3J5cHRvY3VycmVuY3lzLW1pbmluZy1wcm9ibGVtcy0xLmpwZw==.jpg" length="528" type="image/jpg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Bitcoin treasury company Nakamoto falls nearly 67% YTD after reverse stock split </title>
+      <pubDate>Wed, 27 May 2026 19:40:26 +0000</pubDate>
+      <atom:updated>Wed, 27 May 2026 19:40:26 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-treasury-nakamoto-falls-67-reverse-stock-split</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bitcoin-treasury-nakamoto-falls-67-reverse-stock-split?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9hbmFseXMtYW5hbHl0aWNzLWJpc2luZXNzLW1hbi13b21hbi1kb3duLWNpdHktY3Jhc2gtMS5qcGc=.jpg" alt="Bitcoin treasury company Nakamoto falls nearly 67% YTD after reverse stock split " class="type:primaryImage"></p><p>The company owns 5,058 Bitcoin, ranking it as the 20th largest publicly traded BTC treasury company, according to data from Bitcoin Treasuries.</p>]]></description>
+      <dc:creator>Cointelegraph by Vince Quill</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9hbmFseXMtYW5hbHl0aWNzLWJpc2luZXNzLW1hbi13b21hbi1kb3duLWNpdHktY3Jhc2gtMS5qcGc=.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9hbmFseXMtYW5hbHl0aWNzLWJpc2luZXNzLW1hbi13b21hbi1kb3duLWNpdHktY3Jhc2gtMS5qcGc=.jpg" length="528" type="image/jpg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Price predictions 5/27: BTC, ETH, BNB, XRP, SOL, DOGE, HYPE, ZEC, ADA, XMR</title>
+      <pubDate>Wed, 27 May 2026 18:28:39 +0000</pubDate>
+      <atom:updated>Wed, 27 May 2026 18:28:39 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/price-predictions-527-btc-eth-bnb-xrp-sol-doge-hype-zec-ada-xmr</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/price-predictions-527-btc-eth-bnb-xrp-sol-doge-hype-zec-ada-xmr?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1ob3ctdG8tdHJhZGUtY3J5cHRvY3VycmVuY2llcy0yLmpwZw==.jpg" alt="Price predictions 5/27: BTC, ETH, BNB, XRP, SOL, DOGE, HYPE, ZEC, ADA, XMR" class="type:primaryImage"></p><p>Bitcoin briefly lost the $75,000 level after net flows into spot BTC ETFs turned negative. Do technical charts point to a BTC and altcoin recovery?</p>]]></description>
+      <dc:creator>Cointelegraph by Rakesh Upadhyay</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1ob3ctdG8tdHJhZGUtY3J5cHRvY3VycmVuY2llcy0yLmpwZw==.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1ob3ctdG8tdHJhZGUtY3J5cHRvY3VycmVuY2llcy0yLmpwZw==.jpg" length="528" type="image/jpg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Bitcoin price threatens $75K loss as US-Iran peace progress sparks new stocks records</title>
+      <pubDate>Wed, 27 May 2026 16:47:05 +0000</pubDate>
+      <atom:updated>Wed, 27 May 2026 16:47:05 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-price-threatens-75k-loss-as-us-iran-peace-progress-sparks-new-stocks-records</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-price-threatens-75k-loss-as-us-iran-peace-progress-sparks-new-stocks-records?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9yb2FkLXNpZ24tcmVub3ZhdGlvbi1yZWd1bGF0aW9uLWNoYW5nZXMtYml0Y29pbi13ZWxjb21lMjItMy5qcGc=.jpg" alt="Bitcoin price threatens $75K loss as US-Iran peace progress sparks new stocks records" class="type:primaryImage"></p><p>Bitcoin disappointed bulls by dropping below $75,000 on Iran peace deal reports while US stocks hit new all-time highs and oil saw one-month lows on Hormuz hopes.</p>]]></description>
+      <dc:creator>Cointelegraph by William Suberg</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9yb2FkLXNpZ24tcmVub3ZhdGlvbi1yZWd1bGF0aW9uLWNoYW5nZXMtYml0Y29pbi13ZWxjb21lMjItMy5qcGc=.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9yb2FkLXNpZ24tcmVub3ZhdGlvbi1yZWd1bGF0aW9uLWNoYW5nZXMtYml0Y29pbi13ZWxjb21lMjItMy5qcGc=.jpg" length="528" type="image/jpg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Bitcoin price shrugs off $1.3B BlackRock ETF block sale</title>
+      <pubDate>Wed, 27 May 2026 14:24:37 +0000</pubDate>
+      <atom:updated>Wed, 27 May 2026 14:24:37 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-price-shrugs-13b-blackrock-etf-block-sale</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bitcoin-price-shrugs-13b-blackrock-etf-block-sale?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9iaXRjb2luLWV0Zi0xLmpwZw==.jpg" alt="Bitcoin price shrugs off $1.3B BlackRock ETF block sale" class="type:primaryImage"></p><p>Bitcoin’s price stayed firm despite a massive $1.3 billion block sale executed by a mysterious BlackRock ETF holder, which analysts called a sign of large-scale institutional de-risking.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9iaXRjb2luLWV0Zi0xLmpwZw==.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9iaXRjb2luLWV0Zi0xLmpwZw==.jpg" length="528" type="image/jpg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Sold in May and went away? Bitcoin risks another 10% drop as month turns red</title>
+      <pubDate>Wed, 27 May 2026 14:14:29 +0000</pubDate>
+      <atom:updated>Wed, 27 May 2026 14:14:29 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/sell-in-may-and-go-away-bitcoin-risks-another-drop-as-month-turns-red</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/sell-in-may-and-go-away-bitcoin-risks-another-drop-as-month-turns-red?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9iaXRjb2luLXByaWNlLWFuYWx5c2lzLWZhbGxpbmcuanBn.jpg" alt="Sold in May and went away? Bitcoin risks another 10% drop as month turns red" class="type:primaryImage"></p><p>Bitcoin is on track to end May in the red, a historically bearish signal that could point to deeper losses ahead if the post-May track record is any guide.</p>]]></description>
+      <dc:creator>Cointelegraph by Yashu Gola</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9iaXRjb2luLXByaWNlLWFuYWx5c2lzLWZhbGxpbmcuanBn.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9iaXRjb2luLXByaWNlLWFuYWx5c2lzLWZhbGxpbmcuanBn.jpg" length="528" type="image/jpg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Bitcoin analysis eyes sharp rebound after BTC collapses below M2 supply 'fair value'</title>
+      <pubDate>Wed, 27 May 2026 11:07:34 +0000</pubDate>
+      <atom:updated>Wed, 27 May 2026 11:07:34 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-analysis-eyes-sharp-rebound-after-btc-collapses-below-m2-supply-fair-value</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-analysis-eyes-sharp-rebound-after-btc-collapses-below-m2-supply-fair-value?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1tYXJrZXRzLXZvbGF0aWxpdHktcm9sbGVyY29hc3Rlci1iaXRjb2luLmpwZw==.jpg" alt="Bitcoin analysis eyes sharp rebound after BTC collapses below M2 supply 'fair value'" class="type:primaryImage"></p><p>Bitcoin remained trapped "massively below" its "fair" level, as dictated by global liquidity trends and gold ratio, the latest BTC price analysis says.</p>]]></description>
+      <dc:creator>Cointelegraph by William Suberg</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1tYXJrZXRzLXZvbGF0aWxpdHktcm9sbGVyY29hc3Rlci1iaXRjb2luLmpwZw==.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1tYXJrZXRzLXZvbGF0aWxpdHktcm9sbGVyY29hc3Rlci1iaXRjb2luLmpwZw==.jpg" length="528" type="image/jpg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Bitcoin’s recent drop coincides with $1.3B ‘dark pool’ ETF sale: Analyst</title>
+      <pubDate>Wed, 27 May 2026 05:54:03 +0000</pubDate>
+      <atom:updated>Wed, 27 May 2026 05:54:03 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-fall-coincides-billion-dollar-ibit-sale-dark-pool</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bitcoin-fall-coincides-billion-dollar-ibit-sale-dark-pool?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS13aHktY3J5cHRvLW1hcmtldC1pcy1mYWxsaW5nLWJpdGNvaW4tMS5qcGc=.jpg" alt="Bitcoin’s recent drop coincides with $1.3B ‘dark pool’ ETF sale: Analyst" class="type:primaryImage"></p><p>Galaxy Digital’s Alex Thorn says a $1.3 billion sale of BlackRock’s Bitcoin ETF was the largest he has seen on a dark pool, or private trading platform.</p>]]></description>
+      <dc:creator>Cointelegraph by Brayden Lindrea</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS13aHktY3J5cHRvLW1hcmtldC1pcy1mYWxsaW5nLWJpdGNvaW4tMS5qcGc=.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS13aHktY3J5cHRvLW1hcmtldC1pcy1mYWxsaW5nLWJpdGNvaW4tMS5qcGc=.jpg" length="528" type="image/jpg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitcoin drops after $78K pop, but ‘value investor’ keeps ‘hoovering up cheap’ BTC</title>
+      <pubDate>Tue, 26 May 2026 23:57:49 +0000</pubDate>
+      <atom:updated>Tue, 26 May 2026 23:57:49 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-drops-after-78k-pop-but-value-investor-keeps-hoovering-up-cheap-btc</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-drops-after-78k-pop-but-value-investor-keeps-hoovering-up-cheap-btc?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9idW5nZWVqdW1waW5nYml0Y29pbi5qcGc=.jpg" alt="Bitcoin drops after $78K pop, but ‘value investor’ keeps ‘hoovering up cheap’ BTC" class="type:primaryImage"></p><p>Bitcoin’s rangebound trading carries on as bears defend $77,000 and bulls hold out near $74,000.</p>]]></description>
+      <dc:creator>Cointelegraph by Antonio Oliveira</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9idW5nZWVqdW1waW5nYml0Y29pbi5qcGc=.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9idW5nZWVqdW1waW5nYml0Y29pbi5qcGc=.jpg" length="528" type="image/jpg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Bitcoin 'liquidation hunts' control BTC at $77K amid new Iran peace deal doubts</title>
+      <pubDate>Tue, 26 May 2026 16:57:58 +0000</pubDate>
+      <atom:updated>Tue, 26 May 2026 16:57:58 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoin-liquidation-hunts-control-btc-at-77k-amid-new-iran-peace-deal-doubts</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoin-liquidation-hunts-control-btc-at-77k-amid-new-iran-peace-deal-doubts?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaWJpdGNvaW5wcmljZXZvbGF0aWxpdHljYW5hZmZlY3R0aGVwZXJzcGVjdGl2ZW9mZXRmYXBwcm92YWwuanBn.jpg" alt="Bitcoin 'liquidation hunts' control BTC at $77K amid new Iran peace deal doubts" class="type:primaryImage"></p><p>Bitcoin failed to copy US stocks' upside after a spike to $78,000 became one of a series of liquidity grabs.</p>]]></description>
+      <dc:creator>Cointelegraph by William Suberg</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaWJpdGNvaW5wcmljZXZvbGF0aWxpdHljYW5hZmZlY3R0aGVwZXJzcGVjdGl2ZW9mZXRmYXBwcm92YWwuanBn.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaWJpdGNvaW5wcmljZXZvbGF0aWxpdHljYW5hZmZlY3R0aGVwZXJzcGVjdGl2ZW9mZXRmYXBwcm92YWwuanBn.jpg" length="528" type="image/jpg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Strategy buys back $1.5B of debt at discount, cuts outstanding notes to $6.7B</title>
+      <pubDate>Tue, 26 May 2026 15:11:32 +0000</pubDate>
+      <atom:updated>Tue, 26 May 2026 15:11:32 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/strategy-repurchases-15b-notes-cuts-outstanding-debt-67b-2029</guid>
+      <link><![CDATA[https://cointelegraph.com/news/strategy-repurchases-15b-notes-cuts-outstanding-debt-67b-2029?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaWNoaW5haXNzdWVib25kc29uYmxvY2tjaGFpbmhvd3NpZ25pZmljYW50aXN0aGlzLmpwZw==.jpg" alt="Strategy buys back $1.5B of debt at discount, cuts outstanding notes to $6.7B" class="type:primaryImage"></p><p>Strategy reduced aggregate convertible notes outstanding to $6.7 billion after repurchasing 2029 notes for $1.38 billion in cash.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaWNoaW5haXNzdWVib25kc29uYmxvY2tjaGFpbmhvd3NpZ25pZmljYW50aXN0aGlzLmpwZw==.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaWNoaW5haXNzdWVib25kc29uYmxvY2tjaGFpbmhvd3NpZ25pZmljYW50aXN0aGlzLmpwZw==.jpg" length="528" type="image/jpg"/>
+      <category>Latest News</category>
+    </item>
+    <item>
+      <title>Bitcoin’s big cup-and-handle pattern targets ‘minimum’ $220K BTC price</title>
+      <pubDate>Tue, 26 May 2026 14:03:29 +0000</pubDate>
+      <atom:updated>Tue, 26 May 2026 14:03:29 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/markets/bitcoins-cup-and-handle-pattern-targets-minimum-220k-btc-price</guid>
+      <link><![CDATA[https://cointelegraph.com/markets/bitcoins-cup-and-handle-pattern-targets-minimum-220k-btc-price?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1hLWJlZ2lubmVycy1ndWlkZS10by11bmRlcnN0YW5kaW5nLXdyYXBwZWQtYml0Y29pbi0xLmpwZw==.jpg" alt="Bitcoin’s big cup-and-handle pattern targets ‘minimum’ $220K BTC price" class="type:primaryImage"></p><p>Bitcoin cup-and-handle chart breakout targets $220,000, but BTC price must first hold the $74,000 support area.</p>]]></description>
+      <dc:creator>Cointelegraph by Nancy Lubale</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1hLWJlZ2lubmVycy1ndWlkZS10by11bmRlcnN0YW5kaW5nLXdyYXBwZWQtYml0Y29pbi0xLmpwZw==.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1hLWJlZ2lubmVycy1ndWlkZS10by11bmRlcnN0YW5kaW5nLXdyYXBwZWQtYml0Y29pbi0xLmpwZw==.jpg" length="528" type="image/jpg"/>
+      <category>Markets</category>
+    </item>
+    <item>
+      <title>Bitcoin treasury firms add 603 BTC as Strategy pauses buying</title>
+      <pubDate>Tue, 26 May 2026 12:24:45 +0000</pubDate>
+      <atom:updated>Tue, 26 May 2026 12:24:45 +0000</atom:updated>
+      <guid isPermaLink="true">https://cointelegraph.com/news/bitcoin-treasuries-add-603-btc-strategy-bitmine-pause-investments</guid>
+      <link><![CDATA[https://cointelegraph.com/news/bitcoin-treasuries-add-603-btc-strategy-bitmine-pause-investments?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound]]></link>
+      <description><![CDATA[<p style="float:right; margin:0 0 10px 15px; width:240px;"><img src="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1oZXJlLWNvbWVzLXRoZS1jcnlwdG8tY29ycG9yYXRlLXRyZWFzdXJpZXMtMS5qcGc=.jpg" alt="Bitcoin treasury firms add 603 BTC as Strategy pauses buying" class="type:primaryImage"></p><p>Smaller Bitcoin treasury companies bought about $46 million worth of Bitcoin below $80,000 last week as the largest corporate holder paused its weekly buys.</p>]]></description>
+      <dc:creator>Cointelegraph by Zoltan Vardai</dc:creator>
+      <media:content url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1oZXJlLWNvbWVzLXRoZS1jcnlwdG8tY29ycG9yYXRlLXRyZWFzdXJpZXMtMS5qcGc=.jpg" width="528" medium="image"/>
+      <enclosure url="https://images.cointelegraph.com/images/528_aHR0cHM6Ly9zMy1pbWFnZXMuY3RtZWRpYS5pby9tZWRpYS9hcnRpY2xlLWNvdmVycy9oaS1oZXJlLWNvbWVzLXRoZS1jcnlwdG8tY29ycG9yYXRlLXRyZWFzdXJpZXMtMS5qcGc=.jpg" length="528" type="image/jpg"/>
+      <category>Latest News</category>
+    </item>
+  </channel>
+</rss>
